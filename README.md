@@ -1,6 +1,8 @@
-&#9888; Note: An experimental deployment management server written in Rust. Built in 2022–2023 to explore asynchronous web services, PostgreSQL, configuration management and CI/CD architecture.
+&#9888; Development discontinued: An experimental deployment management server written in Rust. Built in 2022–2023 to explore asynchronous web services, PostgreSQL, configuration management and CI/CD architecture.
 
-Development has stopped. The project is incomplete, not completely pushed and is preserved for historical purposes..
+Development has stopped. The published source code is incomplete, and some development work was never pushed to this repository. It is preserved for historical purposes.
+
+---
 
 <div width="100%">
   <img src="https://user-images.githubusercontent.com/76592300/210256285-2440fa75-c3a3-4e7b-a09b-7dd75871aeca.png" />
