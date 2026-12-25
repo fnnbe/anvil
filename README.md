@@ -1,4 +1,6 @@
-<sub>&#9888; Note: All anvil services are still in heavy development, listed features may not be present yet, click on "Watch" to be notified on updates.</sub>
+&#9888; Note: An experimental deployment management server written in Rust. Built in 2022–2023 to explore asynchronous web services, PostgreSQL, configuration management and CI/CD architecture.
+
+Development has stopped. The project is incomplete, not completely pushed and is preserved for historical purposes..
 
 <div width="100%">
   <img src="https://user-images.githubusercontent.com/76592300/210256285-2440fa75-c3a3-4e7b-a09b-7dd75871aeca.png" />
